@@ -91,17 +91,10 @@ function player_mach2()
 	
 	do_slope_momentum()
 	
-	if input_direction_check(INPUTS.down)
+	if input_direction_check(INPUTS.down) and sprite_index != spr_player_mach2jump
 	{
 		state = states.tumble
-		if (grounded)
-			reset_anim(spr_player_machroll)
-		else
-		{
-			sprite_index = spr_player_mach2jump
-			vsp = 10
-		}
-		particle_create(x, y, particles.genericpoof, xscale, 1, spr_jumpdust)
+		reset_anim(spr_player_machroll)
 	}
 	if ((!grounded || scr_slope(x, y + 1)) && scr_hitwall(x + xscale, y))
 	{

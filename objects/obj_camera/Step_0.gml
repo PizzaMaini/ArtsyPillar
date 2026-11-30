@@ -5,7 +5,7 @@ if instance_exists(obj_player)
 	var target_spd = 0
 	var appr_spd = 10
 	
-	var _target_offset = (target.state == states.mach3) ? (target.xscale * 100) : 0;
+	var _target_offset = (target.state == states.mach3 || (target.state == states.tumble && target.movespeed >= 12)) ? (target.xscale * 100) : 0;
 	var _glide_speed = 4; // Pixels per frame (adjust to taste)
 
 	cam_overpos = approach(cam_overpos, _target_offset, _glide_speed);

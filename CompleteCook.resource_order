@@ -339,6 +339,7 @@
     {"name":"sfx_beatbox","order":13,"path":"sounds/sfx_beatbox/sfx_beatbox.yy",},
     {"name":"sfx_bossintro","order":2,"path":"sounds/sfx_bossintro/sfx_bossintro.yy",},
     {"name":"sfx_bottlepop","order":3,"path":"sounds/sfx_bottlepop/sfx_bottlepop.yy",},
+    {"name":"sfx_bounce","order":131,"path":"sounds/sfx_bounce/sfx_bounce.yy",},
     {"name":"sfx_box","order":11,"path":"sounds/sfx_box/sfx_box.yy",},
     {"name":"sfx_break","order":8,"path":"sounds/sfx_break/sfx_break.yy",},
     {"name":"sfx_breakblock1","order":4,"path":"sounds/sfx_breakblock1/sfx_breakblock1.yy",},
