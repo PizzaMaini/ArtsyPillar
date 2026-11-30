@@ -43,9 +43,9 @@ function player_superjump()
 	if anim_ended() && sprite_index == spr_player_Sjumpcancelstart
 	{
 		state = states.mach3
-		sprite_index = spr_player_Sjumpcancel
+		sprite_index = spr_player_mach3
 		jumpstop = true
-		vsp = -4
+		vsp = 0
 		flash = 8
 		movespeed = 12
 		image_speed = 0.35
@@ -93,9 +93,15 @@ function player_superjump()
 		if (input_buffers.grab > 0 || input_check_pressed(INPUTS.dash)) && state != states.bump && sprite_index != spr_player_presentboxspring
 		{
 			input_buffers.grab = 0
-			reset_anim(spr_player_Sjumpcancelstart)
-			scr_sound_3d(sfx_superjumpcancel, x, y)
-			audio_stop_sound(sfx_superjumprelease)
+			state = states.mach3
+			sprite_index = spr_player_mach3
+			jumpstop = true
+			vsp = 0
+			flash = 8
+			movespeed = 12
+			image_speed = 0.35
+			with particle_create(x, y, particles.genericpoof, xscale, 1, spr_crazyruneffect)
+				depth = -150
 		}
 		
 		aftimg_timers.blur.do_it = true

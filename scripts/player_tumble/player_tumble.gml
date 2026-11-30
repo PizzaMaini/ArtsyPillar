@@ -1,6 +1,16 @@
 function player_tumble() //ball is in its own state, player_ball()
 {
 	hsp = xscale * movespeed
+	movespeed = clamp(movespeed,2,20)
+	
+	if (sprite_index == spr_player_crouchslip)
+	{
+		movespeed -= 0.25
+		if movespeed <= 2
+		{
+			state = states.crouch
+		}
+	}
 	
 	if !grounded && sprite_index != spr_player_dive
 	{
@@ -57,7 +67,7 @@ function player_tumble() //ball is in its own state, player_ball()
 	if crouchslipbuffer > 0
 		crouchslipbuffer--
 		
-	if (!input_direction_check(INPUTS.down) && grounded && vsp >= 0 && state != states.bump && scr_can_uncrouch() && crouchslipbuffer <= 0)
+	if (!input_direction_check(INPUTS.down) && grounded && vsp >= 0 && state != states.bump && scr_can_uncrouch() && crouchslipbuffer <= 0 && sprite_index != spr_player_crouchslip)
 	{
 		if input_check(INPUTS.dash)
 		{

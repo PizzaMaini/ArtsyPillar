@@ -70,11 +70,23 @@ function player_mach2()
 	
 	if input_buffers.jump > 0 && coyote_time
 	{
+		if sprite_index == spr_player_mach1
+		{
+		input_buffers.jump = 0
+		state = states.jump
+		vsp = -11
+		scr_sound_3d(sfx_jump, x, y)
+		particle_create(x, y, particles.genericpoof, xscale, 1, spr_jumpdust)
+		sprite_index = spr_player_mach1_jump
+		}
+		else
+		{
 		input_buffers.jump = 0
 		jumpstop = false
 		vsp = -11
 		scr_sound_3d(sfx_jump, x, y)
 		particle_create(x, y, particles.genericpoof, xscale, 1, spr_jumpdust)
+		}
 	}
 	
 	do_slope_momentum()

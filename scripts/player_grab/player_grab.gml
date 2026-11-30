@@ -5,11 +5,7 @@ function player_grab()
 	if (movespeed < 10)
 		movespeed += 0.5
 	
-	if (!input_check(INPUTS.jump) && !jumpstop && vsp < 0.5)
-	{
-		vsp /= 20
-		jumpstop = true
-	}
+	vsp = 0
 	
 	if (input_buffers.jump > 0 && !input_direction_check(INPUTS.down) && coyote_time)
 	{
@@ -32,27 +28,7 @@ function player_grab()
 		particle_create(x, y, particles.genericpoof, xscale, 1, spr_jumpdust)
 	}
 	
-	if (sprite_index == spr_player_suplexdash && !grounded)
-		reset_anim(spr_player_suplexgrabjump)
-	
-	if (grounded && sprite_index == spr_player_suplexgrabjump_loop)
-	{
-		if input_check(INPUTS.dash)
-		{
-			state = states.mach2
-			sprite_index = spr_player_mach2
-		}
-		else
-			state = states.normal
-	}
-	
-	if (scr_hitwall(x + xscale, y) && !grounded)
-	{
-		wallspeed = 6
-		grabclimbbuffer = 10
-		state = states.climbwall
-	}
-	else if (scr_hitwall(x + xscale, y) && grounded)
+	if (scr_hitwall(x + xscale, y))
 	{
 		sprite_index = spr_player_suplexbump
 		state = states.jump
@@ -70,9 +46,6 @@ function player_grab()
 		case spr_player_suplexdash:
 			if anim_ended()
 				state = states.normal
-			break;
-		case spr_player_suplexgrabjump:
-			reset_anim_on_end(spr_player_suplexgrabjump_loop)
 			break;
 	}
 	

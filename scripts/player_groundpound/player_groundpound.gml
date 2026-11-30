@@ -36,6 +36,17 @@ function player_groundpound()
 		particle_timer2 = 10
 	}
 	
+	switch sprite_index
+	{
+		case spr_player_bodyslamstart:
+		vsp = -5
+		break;
+		
+		default:
+		vsp = max(15, vsp + 0.125)
+		break
+	}
+	
 	if anim_ended() && sprite_index == spr_player_bodyslamstart
 		sprite_index = spr_player_bodyslamfall
 	else if sprite_index == spr_player_shotgun_shootdown

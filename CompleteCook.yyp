@@ -114,7 +114,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"CompleteCook",
   "resources":[
@@ -875,6 +875,7 @@
     {"id":{"name":"spr_player_longjump","path":"sprites/spr_player_longjump/spr_player_longjump.yy",},},
     {"id":{"name":"spr_player_lookdoor","path":"sprites/spr_player_lookdoor/spr_player_lookdoor.yy",},},
     {"id":{"name":"spr_player_lungehit","path":"sprites/spr_player_lungehit/spr_player_lungehit.yy",},},
+    {"id":{"name":"spr_player_mach1_jump","path":"sprites/spr_player_mach1_jump/spr_player_mach1_jump.yy",},},
     {"id":{"name":"spr_player_mach1","path":"sprites/spr_player_mach1/spr_player_mach1.yy",},},
     {"id":{"name":"spr_player_mach2","path":"sprites/spr_player_mach2/spr_player_mach2.yy",},},
     {"id":{"name":"spr_player_mach2jump","path":"sprites/spr_player_mach2jump/spr_player_mach2jump.yy",},},

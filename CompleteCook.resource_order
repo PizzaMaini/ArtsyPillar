@@ -786,6 +786,7 @@
     {"name":"spr_player_longjump","order":43,"path":"sprites/spr_player_longjump/spr_player_longjump.yy",},
     {"name":"spr_player_lookdoor","order":57,"path":"sprites/spr_player_lookdoor/spr_player_lookdoor.yy",},
     {"name":"spr_player_lungehit","order":132,"path":"sprites/spr_player_lungehit/spr_player_lungehit.yy",},
+    {"name":"spr_player_mach1_jump","order":154,"path":"sprites/spr_player_mach1_jump/spr_player_mach1_jump.yy",},
     {"name":"spr_player_mach1","order":2,"path":"sprites/spr_player_mach1/spr_player_mach1.yy",},
     {"name":"spr_player_mach2","order":3,"path":"sprites/spr_player_mach2/spr_player_mach2.yy",},
     {"name":"spr_player_mach2jump","order":23,"path":"sprites/spr_player_mach2jump/spr_player_mach2jump.yy",},
