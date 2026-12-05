@@ -162,6 +162,8 @@ winding = 0
 prev_g_room = 0
 prev_g_door = "a"
 
+angle = 0;
+
 uparrow = {
 	yoffset: -50,
 	visible: false,

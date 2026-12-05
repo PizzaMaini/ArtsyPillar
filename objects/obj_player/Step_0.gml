@@ -198,6 +198,24 @@ uparrow.visible = state == states.normal &&
 
 player_sounds()
 
+var _target_angle = 0;
+
+// Check if on a slope and not standing on flat solid ground
+if (scr_slope(x,y+1) && !place_meeting(x, y + 1, obj_solid))
+{
+    var _slope = instance_place(x, y + 1, obj_slope);
+    if (_slope != noone)
+    {
+        // Calculate exact angle from the slope's stretched dimensions
+        // (Or use fixed angles like 15 / 30 if you prefer the snappy Pizza Tower style)
+        var _slope_deg = radtodeg(arctan2(abs(_slope.image_yscale), abs(_slope.image_xscale)));
+        _target_angle = _slope_deg * sign(_slope.image_xscale);
+    }
+}
+
+// Smoothly interpolate toward the target angle (use angle = _target_angle for instant snapping)
+angle = lerp(angle, _target_angle, 0.25);
+
 if (state == states.mach3 || state == states.mach2 || state == states.tumble)
 	railmovespeed = approach(railmovespeed, 0, 0.1);
 else

@@ -17,16 +17,16 @@ if sprite_index == spr_player_walkfront
 	image_blend = make_color_hsv(0, 0, (1 - ((image_number - image_index) / image_number)) * 255)
 
 if pal_select == 12
-	pattern_draw(sprite_index, image_index, xx, yy, pattern_spr, xscale * visual_size, image_yscale * visual_size, image_angle, image_blend, image_alpha)
+	pattern_draw(sprite_index, image_index, xx, yy, pattern_spr, xscale * visual_size, image_yscale * visual_size, angle, image_blend, image_alpha)
 
 pal_swap_set(pal_peppino, pal_select, false)
-draw_sprite_ext(sprite_index, image_index, xx, yy, xscale * visual_size, image_yscale * visual_size, image_angle, image_blend, image_alpha)
+draw_sprite_ext(sprite_index, image_index, xx, yy, xscale * visual_size, image_yscale * visual_size, angle, image_blend, image_alpha)
 pal_swap_reset()
 
 if flash > 0
 {
 	shader_set(shd_flash)
-	draw_sprite_ext(sprite_index, image_index, xx, yy, xscale * visual_size, image_yscale * visual_size, image_angle, image_blend, image_alpha)
+	draw_sprite_ext(sprite_index, image_index, xx, yy, xscale * visual_size, image_yscale * visual_size, angle, image_blend, image_alpha)
 	shader_reset()
 }
 
