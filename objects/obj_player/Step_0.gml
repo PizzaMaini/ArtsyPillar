@@ -86,7 +86,7 @@ if (i_frames > 0 && state != states.hurt)
 else if i_frames <= 0
 	image_alpha = 1
 var sjumpprep = (state == states.superjump && sprite_index != spr_player_superjump && sprite_index != spr_player_presentboxspring && sprite_index != spr_player_Sjumpcancelstart)
-if (state == states.tumble || state == states.ball || state == states.crouch || sjumpprep)
+if (state == states.tumble || state == states.ball || state == states.crouch || (state == states.grind and sprite_index== spr_player_machroll) || sjumpprep)
 	mask_index = mask_player_small
 else
 	mask_index = mask_player

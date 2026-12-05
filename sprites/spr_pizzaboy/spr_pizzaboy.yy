@@ -4,22 +4,22 @@
   "bboxMode":0,
   "bbox_bottom":95,
   "bbox_left":18,
-  "bbox_right":80,
-  "bbox_top":27,
+  "bbox_right":74,
+  "bbox_top":37,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"4c70b027-774d-4100-8409-27b85d1bbe58","name":"4c70b027-774d-4100-8409-27b85d1bbe58","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e0c30cb6-22c8-4b3c-89d8-ff8298af2b5d","name":"e0c30cb6-22c8-4b3c-89d8-ff8298af2b5d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"7cea1bb7-ac69-49bc-8c37-ee7dd0d8ed9b","blendMode":0,"displayName":"default","isLocked":false,"name":"7cea1bb7-ac69-49bc-8c37-ee7dd0d8ed9b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"1a8ef18a-c967-41fc-a61f-9460445e1c07","blendMode":0,"displayName":"default","isLocked":false,"name":"1a8ef18a-c967-41fc-a61f-9460445e1c07","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_pizzaboy",
   "nineSlice":null,
@@ -71,8 +71,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4c70b027-774d-4100-8409-27b85d1bbe58","path":"sprites/spr_pizzaboy/spr_pizzaboy.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bcddf17d-5bff-45fe-b306-aedb5abfb814","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e0c30cb6-22c8-4b3c-89d8-ff8298af2b5d","path":"sprites/spr_pizzaboy/spr_pizzaboy.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cd158fab-935c-4fc2-b074-181664fb3738","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

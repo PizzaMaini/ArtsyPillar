@@ -27,12 +27,12 @@ function player_climbwall() {
         
         if (wallspeed >= 6 && wallspeed < 12) {
             state = states.mach2;
-            movespeed = wallspeed;
+            movespeed = prewallspeed;
         } else if (wallspeed >= 12) {
             flash = 8;
             state = states.mach3;
             sprite_index = spr_player_mach3;
-            movespeed = wallspeed;
+            movespeed = prewallspeed;
         }
         
         x += xscale;
@@ -67,11 +67,19 @@ function player_climbwall() {
         input_buffers.jump = 0;
         movespeed = wallspeed;
         railmovespeed = 0;
-        state = states.mach2;
+		if movespeed > 12
+		{
+			reset_anim(spr_player_mach3);
+			state = states.mach3;
+		}
+		else
+		{
+			reset_anim(spr_player_mach2jump);
+			state = states.mach2;
+		}
         vsp = -11;
         xscale *= -1;
         jumpstop = false;
-        reset_anim(spr_player_mach2jump);
         scr_sound_3d(sfx_jump, x, y);
     }
     

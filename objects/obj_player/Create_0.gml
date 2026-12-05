@@ -48,6 +48,7 @@ player_states[states.slip] = player_slip;
 spawn = "a"
 door_type = fade_types.none
 wasclimbingwall = false
+prewallspeed = 0
 coyote_time = 0
 movespeed = 0
 state = states.normal

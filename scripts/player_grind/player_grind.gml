@@ -2,7 +2,14 @@ function player_grind()
 {
 	if ((hsp < 10 && xscale == 1) || (hsp > -10 && xscale == -1))
 		hsp = approach(hsp, xscale * 10, 0.4)
-	sprite_index = spr_player_grind
+	if input_direction_check(INPUTS.down)
+	{
+		sprite_index = spr_player_machroll
+	}
+	if scr_can_uncrouch() and !input_direction_check(INPUTS.down)
+	{
+		sprite_index = spr_player_grind
+	}
 	image_speed = 0.35
 	
 	if (input_buffers.jump > 0 && (place_meeting(x, y + 1, obj_grindrail) || place_meeting(x, y + 1, obj_grindrailslope)))

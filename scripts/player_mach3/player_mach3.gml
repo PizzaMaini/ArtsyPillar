@@ -1,6 +1,7 @@
 function player_mach3() 
 {
 	hsp = xscale * movespeed
+	prewallspeed = movespeed
 	mach4mode = movespeed > 16
 	
 	var dashpad = sprite_index == spr_player_dashpad

@@ -1,6 +1,7 @@
 function player_mach2() 
 {
 	hsp = xscale * movespeed
+	prewallspeed = movespeed
 	
 	if (grounded && vsp >= 0)
 	{
